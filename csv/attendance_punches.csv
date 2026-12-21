@@ -1,0 +1,3 @@
+external_punch_id,worker_id,punch_type,punched_at
+PUNCH-001,1,IN,2026-12-19T09:00:00+05:30
+PUNCH-002,1,OUT,2026-12-19T18:00:00+05:30
